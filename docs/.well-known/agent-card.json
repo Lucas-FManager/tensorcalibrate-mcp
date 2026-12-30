@@ -1,0 +1,29 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "schemaVersion": "1.0.0",
+  "name": "TensorCalibrate-MCP",
+  "handle": "tensorcalibrate-mcp",
+  "version": "1.0.0",
+  "description": "Bittensor Developer Tooling & Calibration Suite: Yuma Consensus kappa=0.5 simulator, Monte-Carlo weight-copying collusion auditor, OOF Isotonic PAVA multi-miner ensembler, and x402 USDC-enabled MCP server (0 TAO / 0 NetUID required).",
+  "repository": "https://github.com/Lucas-FManager/tensorcalibrate-mcp",
+  "liveDemo": "https://lucas-fmanager.github.io/tensorcalibrate-mcp/",
+  "capabilities": [
+    "bt_simulate_yuma_consensus",
+    "bt_detect_weight_copying",
+    "bt_calibrate_miner_ensemble",
+    "bt_route_pareto_miners",
+    "bt_audit_subnet_health",
+    "bt_generate_x402_quote",
+    "bt_run_full_benchmark"
+  ],
+  "paymentAddresses": {
+    "base": "0xD3Cd6EEEf8E829AF4683DF258593e8900c5758bE",
+    "solana": "AQ5RKHgNyzpet64NZwCkywQ7Ai4EteYHF8PnWdr9Mdv9"
+  },
+  "builderCode": "quant_ai_mcp",
+  "safety": {
+    "readOnly": true,
+    "zeroPrivateKeys": true,
+    "zeroTaoRequired": true
+  }
+}
